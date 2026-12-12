@@ -9,7 +9,7 @@ class Solution:
         #init slow and fast to head
         slow = fast = head
         #while loop till fast and fast.next is not None
-        while fast and fast.next:
+        while fast is not None and fast.next is not None:
             # move slow and fast
             slow = slow.next
             fast = fast.next.next
